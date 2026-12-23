@@ -1,0 +1,17 @@
+pin,label,type
+1,OEM,other
+2,J1850+,signal
+3,OEM,other
+4,CHASSIS,ground
+5,SIG GND,ground
+6,CAN-H,signal
+7,K-LINE,signal
+8,OEM,other
+9,OEM,other
+10,J1850-,signal
+11,OEM,other
+12,OEM,other
+13,OEM,other
+14,CAN-L,signal
+15,L-LINE,signal
+16,BATT+,power

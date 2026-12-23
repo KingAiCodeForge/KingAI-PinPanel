@@ -1,0 +1,10 @@
+pin,label,type
+1,DCD,signal
+2,RXD,signal
+3,TXD,signal
+4,DTR,signal
+5,GND,ground
+6,DSR,signal
+7,RTS,signal
+8,CTS,signal
+9,RI,signal
