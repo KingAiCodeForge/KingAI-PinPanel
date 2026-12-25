@@ -2,6 +2,12 @@
 
 A pinout CSV goes in, a colour-coded breakout box comes out, split by toolhead.
 
+## Snapmaker U1 Hardware Sponsorship voting
+
+PinPanel is listed in the official Phase 2 hardware sponsorship ballot as **#45360**. [View the voting gallery](https://app.easypromosapp.com/gallery/3056330/428320) and search for PinPanel or #45360. Each verified voter selects three distinct projects; voting closes 3 January 2027 at 23:59 UTC (4 January, 10:29 am Adelaide time).
+
+[Official Snapmaker forum submission](https://forum.snapmaker.com/t/u1-sponsorship-pinpanel-a-pinout-table-in-a-colour-coded-breakout-box-out/45360). Sponsorship is not yet awarded.
+
     python pinpanel.py examples/obd2_j1962.csv -o build/obd2_review
     python check.py examples/obd2_j1962.csv build/obd2_review
 
